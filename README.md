@@ -90,6 +90,9 @@ Depuis ce répertoire, construire l'image :
 wslc build -t preservation-tools:1.0 .
 ```
 
+Note : si votre organisation utilise un proxy, cette étape ne fonctionnera pas, auquel cas une solution est documentée [ici](https://github.com/tledoux/preservation-container/issues/2).
+
+
 L'image est identifiée par le nom `preservation-tools` et le tag `1.0`.
 
 Pour consulter les images disponibles :
